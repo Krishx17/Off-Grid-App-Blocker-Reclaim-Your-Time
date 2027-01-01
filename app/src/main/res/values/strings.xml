@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_description">Closes the apps you selected once their 1 hour daily limit is used up. It does not read screen content.</string>
+</resources>
